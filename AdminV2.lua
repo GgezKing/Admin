@@ -6,7 +6,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local LocalPlayer = Players.LocalPlayer
 local CREATOR_NAME = "ZerozKingner000" -- เปลี่ยนเป็นชื่อบัญชี Roblox ของคุณ
-local BADGE_TEXT = "คนทำสคริป Camel"
+local BADGE_TEXT = "คนทำสคริป 888"
 local PREFIX = ";"
 local IS_CREATOR = (LocalPlayer.Name == CREATOR_NAME)
 
